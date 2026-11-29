@@ -1,14 +1,14 @@
-# Coy — Discover Tab
+# Coy -> Discover Tab
 
 A swipe-based discovery feature for [Coy](https://app.getcoy.com), built as a standalone Next.js app. Swipe right to like, left to pass — matches happen only when both sides like each other.
 
 ## Tech Stack
 
-| Layer | Tool |
-|-------|------|
+| Layer    | Tool                                              |
+| -------- | ------------------------------------------------- |
 | Frontend | Next.js 14, React 18, Tailwind CSS, Framer Motion |
-| Backend | Next.js API Routes |
-| Storage | JSON file store (persists across reloads) |
+| Backend  | Next.js API Routes                                |
+| Storage  | JSON file store (persists across reloads)         |
 
 ## Getting Started
 
@@ -23,13 +23,14 @@ Open **http://localhost:3000** — the app defaults to the Discover tab.
 
 ## API Reference
 
-| Method | Endpoint | Description |
-|--------|----------|-------------|
-| `GET` | `/api/feed` | Returns profiles the user hasn't swiped on yet |
-| `POST` | `/api/swipe` | Records a like or pass; returns `{ matched, matchedProfile }` |
-| `GET` | `/api/matches` | Returns all mutual matches |
+| Method   | Endpoint         | Description                                                     |
+| -------- | ---------------- | --------------------------------------------------------------- |
+| `GET`  | `/api/feed`    | Returns profiles the user hasn't swiped on yet                  |
+| `POST` | `/api/swipe`   | Records a like or pass; returns `{ matched, matchedProfile }` |
+| `GET`  | `/api/matches` | Returns all mutual matches                                      |
 
 **POST /api/swipe** expects:
+
 ```json
 { "profileId": 1, "action": "like" }
 ```
