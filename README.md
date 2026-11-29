@@ -72,3 +72,42 @@ data/
 ├── swipes.json
 └── matches.json
 ```
+
+## What's Inside
+
+- **32 seeded profiles** — name, age, photo, bio, city/college, interests
+- **12 profiles** pre-configured to like the current user (so matches happen during demo)
+- **Swipe cards** with drag gestures (mobile) and like/pass buttons (desktop)
+- **LIKE / NOPE overlays** that fade in as you drag
+- **"It's a Match!" screen** with confetti when both sides like each other
+- **Matches tab** showing all mutual matches
+- **Privacy** — who liked you is never exposed unless it's mutual
+- **Persistence** — swipes and matches survive page reloads
+
+## Project Structure
+
+```
+src/
+├── app/
+│   ├── api/
+│   │   ├── feed/route.js
+│   │   ├── swipe/route.js
+│   │   └── matches/route.js
+│   ├── globals.css
+│   ├── layout.js
+│   └── page.js
+├── components/
+│   ├── DiscoverTab.js
+│   ├── SwipeCard.js
+│   ├── MatchModal.js
+│   ├── MatchesTab.js
+│   ├── HomeTab.js 
+│   ├── EmptyState.js
+│   └── TabBar.js
+└── lib/
+    └── db.js
+data/
+├── profiles.json
+├── swipes.json
+└── matches.json
+```
