@@ -1,1 +1,34 @@
-{}
+{
+  "1": {
+    "action": "like",
+    "timestamp": "2026-11-29T07:45:02.775Z"
+  },
+  "2": {
+    "action": "pass",
+    "timestamp": "2026-11-29T07:45:08.488Z"
+  },
+  "3": {
+    "action": "pass",
+    "timestamp": "2026-11-29T07:45:10.335Z"
+  },
+  "4": {
+    "action": "pass",
+    "timestamp": "2026-11-29T07:45:11.729Z"
+  },
+  "5": {
+    "action": "pass",
+    "timestamp": "2026-11-29T07:45:13.779Z"
+  },
+  "6": {
+    "action": "like",
+    "timestamp": "2026-11-29T07:45:16.145Z"
+  },
+  "7": {
+    "action": "like",
+    "timestamp": "2026-11-29T07:45:17.862Z"
+  },
+  "8": {
+    "action": "pass",
+    "timestamp": "2026-11-29T07:45:19.384Z"
+  }
+}

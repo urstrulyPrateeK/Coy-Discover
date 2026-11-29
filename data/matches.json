@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "id": 1,
+    "name": "Ananya Sharma",
+    "age": 22,
+    "photo": "https://randomuser.me/api/portraits/women/1.jpg",
+    "bio": "Tea over coffee. Sunsets over sunrises. Looking for someone who gets my terrible puns.",
+    "location": "Delhi University",
+    "interests": [
+      "photography",
+      "hiking",
+      "chai",
+      "stand-up comedy"
+    ],
+    "matchedAt": "2026-11-29T07:45:02.777Z"
+  }
+]
