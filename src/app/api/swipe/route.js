@@ -30,12 +30,14 @@ export async function POST(request) {
       const alreadyMatched = matches.some((m) => m.id === profileId);
 
       if (!alreadyMatched) {
-        matches.push({ ...profile, matchedAt: new Date().toISOString() });
+        const { likedCurrentUser, ...cleanProfile } = profile;
+        matches.push({ ...cleanProfile, matchedAt: new Date().toISOString() });
         saveMatches(matches);
       }
 
+      const { likedCurrentUser, ...safeProfile } = profile;
       matched = true;
-      matchedProfile = profile;
+      matchedProfile = safeProfile;
     }
   }
 

@@ -48,11 +48,9 @@ export default function MatchModal({ profile, onClose }) {
         exit={{ opacity: 0 }}
       >
         <div className="absolute inset-0 bg-black/80 backdrop-blur-md" />
-
         {confetti.map((piece) => (
           <ConfettiPiece key={piece.id} color={piece.color} delay={piece.delay} />
         ))}
-
         <motion.div
           className="relative z-10 flex flex-col items-center px-8 text-center"
           initial={{ scale: 0.5, opacity: 0, y: 40 }}
@@ -65,11 +63,10 @@ export default function MatchModal({ profile, onClose }) {
             animate={{ scale: 1, rotate: 0 }}
             transition={{ type: "spring", damping: 10, stiffness: 150, delay: 0.3 }}
           >
-            <div className="w-20 h-20 rounded-full bg-gradient-to-br from-coy-pink to-coy-rose flex items-center justify-center match-pulse">
+            <div className="w-20 h-20 rounded-full bg-gradient-to-br from-[#FF6B8A] to-[#FF3366] flex items-center justify-center match-pulse">
               <HiHeart className="text-4xl text-white" />
             </div>
           </motion.div>
-
           <motion.h2
             className="text-4xl font-extrabold gradient-text mb-2"
             initial={{ y: 20, opacity: 0 }}
@@ -78,7 +75,6 @@ export default function MatchModal({ profile, onClose }) {
           >
             It's a Match!
           </motion.h2>
-
           <motion.p
             className="text-white/50 text-sm mb-8 max-w-[260px]"
             initial={{ y: 20, opacity: 0 }}
@@ -87,14 +83,13 @@ export default function MatchModal({ profile, onClose }) {
           >
             You and {profile.name} liked each other
           </motion.p>
-
           <motion.div
             className="flex items-center gap-4 mb-10"
             initial={{ y: 20, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
             transition={{ delay: 0.6 }}
           >
-            <div className="w-24 h-24 rounded-full overflow-hidden border-2 border-coy-pink ring-4 ring-coy-pink/20">
+            <div className="w-24 h-24 rounded-full overflow-hidden border-2 border-[#FF6B8A] ring-4 ring-[#FF6B8A]/20">
               <img
                 src={profile.photo}
                 alt={profile.name}
@@ -102,10 +97,9 @@ export default function MatchModal({ profile, onClose }) {
               />
             </div>
           </motion.div>
-
           <motion.button
             onClick={onClose}
-            className="px-8 py-3 rounded-full bg-gradient-to-r from-coy-pink to-coy-rose text-white font-semibold text-sm hover:shadow-lg hover:shadow-coy-pink/25 transition-all active:scale-95"
+            className="px-8 py-3 rounded-full bg-gradient-to-r from-[#FF6B8A] to-[#FF3366] text-white font-semibold text-sm hover:shadow-lg hover:shadow-[#FF6B8A]/25 transition-all active:scale-95"
             initial={{ y: 20, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
             transition={{ delay: 0.7 }}
@@ -114,7 +108,6 @@ export default function MatchModal({ profile, onClose }) {
           >
             Keep Swiping
           </motion.button>
-
           <button
             onClick={onClose}
             className="absolute -top-2 -right-2 w-8 h-8 rounded-full bg-white/10 flex items-center justify-center hover:bg-white/20 transition-colors"

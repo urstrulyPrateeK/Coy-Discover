@@ -21,16 +21,20 @@ export default function TabBar({ active, onChange }) {
               onClick={() => onChange(tab.id)}
               className={`flex flex-col items-center gap-0.5 px-5 py-2 rounded-xl transition-all duration-300 ${
                 isActive
-                  ? "text-coy-pink scale-105"
+                  ? "text-[#FF6B8A] scale-105"
                   : "text-white/40 hover:text-white/60"
               }`}
             >
-              <Icon className={`text-[22px] transition-all duration-300 ${isActive ? "drop-shadow-[0_0_8px_rgba(255,107,138,0.6)]" : ""}`} />
+              <Icon
+                className={`text-[22px] transition-all duration-300 ${
+                  isActive ? "drop-shadow-[0_0_8px_rgba(255,107,138,0.6)]" : ""
+                }`}
+              />
               <span className="text-[10px] font-semibold tracking-wide uppercase">
                 {tab.label}
               </span>
               {isActive && (
-                <div className="w-1 h-1 rounded-full bg-coy-pink mt-0.5" />
+                <div className="w-1 h-1 rounded-full bg-[#FF6B8A] mt-0.5" />
               )}
             </button>
           );

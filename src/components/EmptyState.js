@@ -16,7 +16,7 @@ export default function EmptyState({ onRefresh }) {
       </p>
       <button
         onClick={onRefresh}
-        className="px-6 py-2.5 rounded-full bg-gradient-to-r from-coy-pink to-coy-violet text-white text-sm font-medium hover:shadow-lg hover:shadow-coy-pink/20 transition-all active:scale-95"
+        className="px-6 py-2.5 rounded-full bg-gradient-to-r from-[#FF6B8A] to-[#8B5CF6] text-white text-sm font-medium hover:shadow-lg hover:shadow-[#FF6B8A]/20 transition-all active:scale-95"
       >
         Refresh
       </button>
